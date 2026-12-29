@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/aggarwalanmol1/L/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aggarwalanmol1/L/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aggarwalanmol1/L/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aggarwalanmol1/L/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aggarwalanmol1/L/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/aggarwalanmol1/L/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/aggarwalanmol1/L/tree/master/3934-smallest-unique-subarray) |
@@ -363,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0318-maximum-product-of-word-lengths](https://github.com/aggarwalanmol1/L/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 | [0338-counting-bits](https://github.com/aggarwalanmol1/L/tree/main/0338-counting-bits/) | Easy |
 | [0342-power-of-four](https://github.com/aggarwalanmol1/L/tree/main/0342-power-of-four/) | Easy |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aggarwalanmol1/L/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Linked List
 |  |
 | ------- |
@@ -415,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aggarwalanmol1/L/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aggarwalanmol1/L/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aggarwalanmol1/L/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aggarwalanmol1/L/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/aggarwalanmol1/L/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Two Pointers
 |  |
@@ -540,11 +543,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0332-reconstruct-itinerary](https://github.com/aggarwalanmol1/L/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aggarwalanmol1/L/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/aggarwalanmol1/L/tree/main/2076-process-restricted-friend-requests/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aggarwalanmol1/L/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/aggarwalanmol1/L/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aggarwalanmol1/L/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aggarwalanmol1/L/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Memoization
 |  |
 | ------- |
@@ -654,4 +659,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aggarwalanmol1/L/tree/main/1201-ugly-number-iii/) | Medium |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aggarwalanmol1/L/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
